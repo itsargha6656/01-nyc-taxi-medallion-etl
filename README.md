@@ -59,6 +59,4 @@ Missing timestamps · missing fare or distance · missing zip · non-positive fa
 
 The default catalog is `workspace` and the default schema is `nyc_taxi`. Change them in the `00_config` widgets (and the two `USE` lines in `03_gold_aggregates`).
 
-## Screenshots
 
-_Add screenshots of `04_visualize` charts, the job run graph and the dashboard to `docs/` and link them here._
